@@ -1,0 +1,214 @@
+[
+  {
+    "id": "APP-2026-1001",
+    "candidateId": "CAND-2026-1001",
+    "jobId": "JOB-FE-101",
+    "fullName": "Ananya Sharma",
+    "email": "ananya.sharma@example.com",
+    "phone": "+91 98102 33412",
+    "resumeUrl": "https://talentflow.local/resumes/Ananya_Sharma_Resume.pdf",
+    "coverLetter": "Designed a modular wizard architecture with step-level schema checks and keyboard focus restoration.",
+    "status": "Shortlisted",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-12-08T09:15:00.000Z",
+    "updatedAt": "2026-12-13T11:30:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-12-08T09:15:00.000Z",
+        "actor": "Ananya Sharma (Candidate)",
+        "note": "Application submitted for JOB-FE-101."
+      },
+      {
+        "status": "Shortlisted",
+        "changedAt": "2026-12-13T11:30:00.000Z",
+        "actor": "Priya Menon (Recruiter)",
+        "note": "Synchronized initial status from pipeline stage \"Interview\"."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-1002",
+    "candidateId": "CAND-2026-1002",
+    "jobId": "JOB-BE-102",
+    "fullName": "Kabir Malhotra",
+    "email": "kabir.malhotra@example.com",
+    "phone": "+91 98990 11245",
+    "resumeUrl": "https://talentflow.local/resumes/Kabir_Malhotra_CV.pdf",
+    "coverLetter": "Model transitions as an explicit finite-state map and validate both pre-conditions and payload schemas.",
+    "status": "Selected",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-12-02T08:00:00.000Z",
+    "updatedAt": "2026-12-14T14:15:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-12-02T08:00:00.000Z",
+        "actor": "Kabir Malhotra (Candidate)",
+        "note": "Application submitted for JOB-BE-102."
+      },
+      {
+        "status": "Selected",
+        "changedAt": "2026-12-14T14:15:00.000Z",
+        "actor": "Priya Menon (Recruiter)",
+        "note": "Synchronized initial status from pipeline stage \"Offer\"."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-1003",
+    "candidateId": "CAND-2026-1003",
+    "jobId": "JOB-UX-103",
+    "fullName": "Neha Verma",
+    "email": "neha.verma@example.com",
+    "phone": "+91 99104 77612",
+    "resumeUrl": "https://talentflow.local/resumes/Neha_Verma_UX_Resume.pdf",
+    "coverLetter": "Split a dense healthcare intake form into 4 progressive steps, lifting completion from 61% to 89%.",
+    "status": "Shortlisted",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-12-05T11:00:00.000Z",
+    "updatedAt": "2026-12-13T17:00:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-12-05T11:00:00.000Z",
+        "actor": "Neha Verma (Candidate)",
+        "note": "Application submitted for JOB-UX-103."
+      },
+      {
+        "status": "Shortlisted",
+        "changedAt": "2026-12-13T17:00:00.000Z",
+        "actor": "Priya Menon (Recruiter)",
+        "note": "Synchronized initial status from pipeline stage \"Assessment\"."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-1004",
+    "candidateId": "CAND-2026-1004",
+    "jobId": "JOB-QA-104",
+    "fullName": "Ishaan Bose",
+    "email": "ishaan.bose@example.com",
+    "phone": "+91 98301 55678",
+    "resumeUrl": "https://talentflow.local/resumes/Ishaan_Bose_SDET.pdf",
+    "coverLetter": "Combine state-transition matrix API tests with Playwright cross-viewport UI assertions.",
+    "status": "Pending",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-12-11T10:15:00.000Z",
+    "updatedAt": "2026-12-13T09:40:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-12-11T10:15:00.000Z",
+        "actor": "Ishaan Bose (Candidate)",
+        "note": "Application submitted for JOB-QA-104."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-1005",
+    "candidateId": "CAND-2026-1005",
+    "jobId": "JOB-PM-105",
+    "fullName": "Divya Iyer",
+    "email": "divya.iyer@example.com",
+    "phone": "+91 98204 66129",
+    "resumeUrl": "https://talentflow.local/resumes/Divya_Iyer_Resume.pdf",
+    "coverLetter": "Track step-by-step completion rate, field-level validation error frequency, and time-to-submit.",
+    "status": "Pending",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-12-14T16:40:00.000Z",
+    "updatedAt": "2026-12-14T16:40:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-12-14T16:40:00.000Z",
+        "actor": "Divya Iyer (Candidate)",
+        "note": "Application submitted for JOB-PM-105."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-1006",
+    "candidateId": "CAND-2026-1006",
+    "jobId": "JOB-FE-101",
+    "fullName": "Siddharth Joshi",
+    "email": "siddharth.joshi@example.com",
+    "phone": "+91 97654 22190",
+    "resumeUrl": "https://talentflow.local/resumes/Siddharth_Joshi_CV.pdf",
+    "coverLetter": "Created schema-driven multi-step forms with optimistic persistence and ARIA live error regions.",
+    "status": "Selected",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-11-25T09:00:00.000Z",
+    "updatedAt": "2026-12-12T18:00:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-11-25T09:00:00.000Z",
+        "actor": "Siddharth Joshi (Candidate)",
+        "note": "Application submitted for JOB-FE-101."
+      },
+      {
+        "status": "Selected",
+        "changedAt": "2026-12-12T18:00:00.000Z",
+        "actor": "Priya Menon (Recruiter)",
+        "note": "Synchronized initial status from pipeline stage \"Hired\"."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-1007",
+    "candidateId": "CAND-2026-1007",
+    "jobId": "JOB-BE-102",
+    "fullName": "Tarun Bansal",
+    "email": "tarun.bansal@example.com",
+    "phone": "+91 98180 99412",
+    "resumeUrl": "https://talentflow.local/resumes/Tarun_Bansal_Resume.docx",
+    "coverLetter": "Used middleware functions to validate request bodies before saving to MongoDB.",
+    "status": "Rejected",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-12-04T14:20:00.000Z",
+    "updatedAt": "2026-12-09T10:00:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-12-04T14:20:00.000Z",
+        "actor": "Tarun Bansal (Candidate)",
+        "note": "Application submitted for JOB-BE-102."
+      },
+      {
+        "status": "Rejected",
+        "changedAt": "2026-12-09T10:00:00.000Z",
+        "actor": "Priya Menon (Recruiter)",
+        "note": "Synchronized initial status from pipeline stage \"Rejected\"."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-1008",
+    "candidateId": "CAND-2026-1008",
+    "jobId": "JOB-UX-103",
+    "fullName": "Riya Kulkarni",
+    "email": "riya.kulkarni@example.com",
+    "phone": "+91 98220 44123",
+    "resumeUrl": "https://talentflow.local/resumes/Riya_Kulkarni_CV.pdf",
+    "coverLetter": "Streamlined account setup into 3 concise cards with inline validation.",
+    "status": "Rejected",
+    "sourceDataset": "practice-data",
+    "createdAt": "2026-12-06T12:00:00.000Z",
+    "updatedAt": "2026-12-11T08:45:00.000Z",
+    "statusHistory": [
+      {
+        "status": "Pending",
+        "changedAt": "2026-12-06T12:00:00.000Z",
+        "actor": "Riya Kulkarni (Candidate)",
+        "note": "Application submitted for JOB-UX-103."
+      },
+      {
+        "status": "Rejected",
+        "changedAt": "2026-12-11T08:45:00.000Z",
+        "actor": "Priya Menon (Recruiter)",
+        "note": "Synchronized initial status from pipeline stage \"Withdrawn\"."
+      }
+    ]
+  }
+]
